@@ -63,7 +63,7 @@ This section contains all the functions of the script.
 * Close UI ~~ Ingame key to close all interface.
 * Inventory ~~ Ingame key to open inventory page.
 * W-Swap ~~ Ingame key for weapon swap
-* Item Pickup ~~ Ingame key for Item Pickup
+* Item Pickup ~~ Ingame key for Item Pickup **THIS KEY ACTIVATES LOOT VACUUM IF ENABLED**
 
 
 
@@ -89,7 +89,7 @@ This is an assortment of the additional logic added to the script.
 * Detonate Mines ~~ enable to always detonate mines you place. will sleep for half a second on detonation.
 * All-Flasks respects CD ~~ This allows you to spam the button without killing all your flask charges.
   * Disable this to return to previous behavior of pressing everything immediately.
-* Loot Vacuum ~~ Press the item pickup key to click items under cursor
+* Loot Vacuum ~~ Press the Item Pickup key to click items under cursor
 * Sell at Vendor ~~ Enable vendoring items.
 * Leave Map UnId ~~ For those who prefer a spicy map selection
 * UltraWide Scaling ~~ Scaling for 21:9 (3840 x 1080)
