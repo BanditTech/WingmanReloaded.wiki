@@ -64,3 +64,34 @@ This section contains all the functions of the script.
 * Inventory ~~ Ingame key to open inventory page.
 * W-Swap ~~ Ingame key for weapon swap
 * Item Pickup ~~ Ingame key for Item Pickup
+
+
+
+# Calibration 
+The color of the game may be somewhat different for your computer. 
+
+In these situations we would need to have some way to recalibrate those colors.
+
+This section allows you to grab any individual pixel color for each game condition. 
+* If recalibrating Vendor gamestate, open the vendor sell window and then click OnVendor.
+* If recalibrating Stash gamestate, open stash and then click OnStash
+* Etc...
+
+
+# Stash Management
+This section allows you to choose where the items are sent to in your stash tabs.
+* These options are used by the ID/Vend/Stash tool when at the stash window
+* you can disable any of the stash types to not send them into stash.
+* you can disable the entire stash routine in **Other Functions**
+
+# Other Functions
+This is an assortment of the additional logic added to the script.
+* Detonate Mines ~~ enable to always detonate mines you place. will sleep for half a second on detonation.
+* All-Flasks respects CD ~~ This allows you to spam the button without killing all your flask charges.
+  * Disable this to return to previous behavior of pressing everything immediately.
+* Loot Vacuum ~~ Press the item pickup key to click items under cursor
+* Sell at Vendor ~~ Enable vendoring items.
+* Leave Map UnId ~~ For those who prefer a spicy map selection
+* UltraWide Scaling ~~ Scaling for 21:9 (3840 x 1080)
+* Ctrl 1-10 stash tabs ~~ Enable or Disable keys to move to any stash tab 1-10
+* Adjust latency ~~ Use value 1 for low latency, 2 for medium to high latency, and 3 for high as fuck latency.
