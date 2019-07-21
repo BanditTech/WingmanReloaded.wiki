@@ -1,6 +1,8 @@
 # Welcome to the WingmanReloaded wiki!
  I will try to gather information on how to setup and run this script
 
+Here are some links for the [Project Page](https://github.com/BanditTech/WingmanReloaded) and the [Latest Release](https://github.com/BanditTech/WingmanReloaded/releases/latest)
+
 ## Flask settings
 This section of the script is all about your character type and the flask durations.
  * Choose one of the three types:
