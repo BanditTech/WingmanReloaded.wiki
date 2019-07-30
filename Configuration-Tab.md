@@ -41,13 +41,13 @@ Other function checkboxes:
 * Detonate Mines ~~ enable to always detonate mines you place. will sleep for half a second on detonation.
 * Ctrl 1-10 stash tabs ~~ Enable or Disable keys to move to any stash tab 1-10
 
-## Keybinds
+## Hotkey Management
 This section contains all the functions of the script.
 * To assign the keybinding as active, type the key into the editboxes.
 * The hotkey modifiers go in front of the key with no spaces.
 * If a key is not working, make sure you check the capitalization.
 
-### Function KEYS
+### Keybinds
 * Open this GUI ~~ Opens the main settings window.
 * Auto-Flask ~~ Enables the Flask timer
 * Auto-Quit ~~ Enables the Quit checks
@@ -64,4 +64,21 @@ This section contains all the functions of the script.
 * Close UI ~~ Ingame key to close all interface.
 * Inventory ~~ Ingame key to open inventory page.
 * W-Swap ~~ Ingame key for weapon swap
-* Item Pickup ~~ Ingame key for Item Pickup **THIS KEY ACTIVATES LOOT VACUUM IF ENABLED**
+* Item Pickup ~~ Ingame key for Item Pickup
+
+Other Settings:
+* Loot Vacuum? ~~ Enables clicking loot under the cursor, uses the Item Pickup key as its hotkey.
+* Pop Flasks Respect CD? ~~ When Disabled the script presses every flask, when Enabled only flasks not on Cooldown will trigger.
+  * This setting modifies the Pop Flasks hotkey in the Keybinds section.
+
+### Hotkey Modifiers
+* this contains hints for setting up your hotkeys
+* If you need additional help, you can find the listing of all keys by pressing the ? button.
+* To apply a modifier to your hotkey, use the symbols on the left of your matching key in the hints.
+  * Place the symbol in front of the hotkey **WITHOUT ANY SPACE**.
+
+## Submit Settings
+* The save button is only enabled when the Path of Exile program has been detected as running.
+* The check button will appear when the program has been launched without PoE being open.
+  * Press the Check button to rescan for the PoE program and enable the save button.
+* The wiki button links to this Wiki! 💃 
