@@ -10,3 +10,7 @@ Alternate gem is where it is placed.
 * Use the Coord tool to find the X and Y values.
 
 **THESE VALUES DO NOT SCALE**. you must input the new location if you change resolutions.
+
+Other function checkboxes:
+* Detonate Mines ~~ enable to always detonate mines you place. will sleep for half a second on detonation.
+* Ctrl 1-10 stash tabs ~~ Enable or Disable keys to move to any stash tab 1-10
