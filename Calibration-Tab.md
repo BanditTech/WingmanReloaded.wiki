@@ -19,4 +19,5 @@ This section allows you to grab any individual pixel color for each game conditi
    * Everything is adjusted to 3840x1080
 * Show GUI on Startup? ~~ Returns the script to its old function of popping up with the GUI when the script starts
   * To quickly reload the script without needing to open the interface, press Alt+Escape and it will reload.
-* Adjust Latency ~~ This allows people with high latency to use the script. 1 is default, 2 is 1/2 speed, 3 is 1/3 speed.
+* Adjust Latency ~~ This allows people with high latency to use the script. 
+  * 1 is default, 2 is 1/2 speed, 3 is 1/3 speed.
