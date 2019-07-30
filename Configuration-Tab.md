@@ -1,6 +1,11 @@
 ## Flask settings
 This section of the script is all about your character type and the flask durations.
- * Choose one of the three types:
+
+* Flask Profile Quickslots:
+  * Load 1-3 are for quickly loading flask profiles you have saved to the first three slots
+  * To save your flask settings you will need to go to the **Profiles Tab**
+
+* Choose one of the three character types:
    * Pure life based
    * Hybrid life and Energy Shield
    * Energy Shield only CI
