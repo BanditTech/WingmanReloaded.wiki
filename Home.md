@@ -1,4 +1,4 @@
-# Welcome to the WingmanReload Wiki-Page
+# Welcome to the WingmanReloaded Wiki-Page
  I will try to gather information on how to setup and run this script
 
 Here are some links for the [Project Page](https://github.com/BanditTech/WingmanReloaded) and the [Latest Release](https://github.com/BanditTech/WingmanReloaded/releases/latest)
