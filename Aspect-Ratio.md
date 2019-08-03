@@ -119,7 +119,6 @@ For Life and ES makes sure to pay attention, the values are 20-90% which is bott
 
 # Submiting New Aspect Ratio
 
-To submit the information to me, either:
-  * Fork the project and verify that it is working. Then submit a pull request (for those more familiar with git this is best)
+To submit the information to me:
   * [Submit a Request Ticket](https://github.com/BanditTech/WingmanReloaded/issues/new?assignees=BanditTech&labels=enhancement&template=feature_request.md&title=%5BREQUEST%5D) in the [Issues](https://github.com/BanditTech/WingmanReloaded/issues) page with the modified values and I will include them into the script if they are valid.
     * Please also provide me with the full set of images you used to assemble your data points in order to verify.
