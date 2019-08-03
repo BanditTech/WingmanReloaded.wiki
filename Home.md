@@ -8,3 +8,6 @@ For help with configuration:
 * [Profiles Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Profiles-Tab)
 * [Calibration Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Calibration-Tab)
 * [Inventory Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Inventory-Tab)
+
+For anyone running a Non-Supported Aspect Ratio:
+* [Aspect Ratio](https://github.com/BanditTech/WingmanReloaded/wiki/Aspect-Ratio)
