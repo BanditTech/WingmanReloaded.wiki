@@ -24,7 +24,6 @@ Now you select any special flasks.
 Below that there are checkboxes in the flask columns and two edit boxes on the leftmost side.
 * These are your primary attack key and secondary attack.
  * Check any of the boxes in each flask column to activate that flask when you are pressing the assigned key. 
-   * (Currently have to hold the key for a half second or more)
 
 ## Auto-Quit Options
 This section is rather simple, select the life percent and method of exit below that.
