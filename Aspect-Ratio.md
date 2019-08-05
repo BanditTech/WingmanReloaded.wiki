@@ -11,7 +11,7 @@ Use [Aspect Ratio Calculator](https://andrew.hedges.name/experiments/aspect_rati
 
 
 # Gathering Information for a new Resolution
-These are the locations of each pixel check that this script performs encircled by a red outline. For the line marking on the Life and ES it is to signify the begining and end of the line of coordinates. There are a total of 8 positions with 7 spaces between them.
+These are the locations encircled by a red outline where each pixel check is performed by the script. For the line marking on the Life and ES it is to signify the begining and end of the line of coordinates. There are a total of 8 positions with 7 spaces between them.
 
 The stash size is the measurement of how many pixels are the height of each tab. Stash tab list needs to be positioned exactly one length of StashTabSize from the middle of the first tab slot, the line shows this with the pixel location to be captured encircled.
 
