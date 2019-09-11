@@ -1,32 +1,49 @@
-## Flask settings
-This section of the script is all about your character type and the flask durations.
+## Calibration 
+The color of the game may be somewhat different for your computer. 
+Or maybe you have adjusted the resolution of the game.
+In these situations we would need to have some way to recalibrate those colors.
 
-* Flask Profile Quickslots:
-  * Load 1-3 are for quickly loading flask profiles you have saved to the first three slots
-  * To save your flask settings you will need to go to the **Profiles Tab**
+This section allows you to grab any individual pixel color for each game condition. 
+  * If recalibrating Hideout gamestate, enter your hideout and then 
+    * Make sure your Hideout menu is displayed then click OnHideout Color
+    * Make sure your Hideout menu is Minimized then click OnHideoutMin Color
+  * If recalibrating on character gamestate, simply be on a character and then click OnChar Color
+  * If recalibrating Chat gamestate, open Chat panel and then click OnChat Color
+    * Make sure no other panels are open moving the chat.
+  * If recalibrating Inventory gamestate, open Inventory panel and then click OnInventory Color
+  * If recalibrating Stash gamestate, open Stash panel and then click OnStash Color
+  * If recalibrating Vendor gamestate, open the Vendor sell panel and then click OnVendor Color
+  * If recalibrating Divination gamestate, open the Divination Trade panel and then click OnDiv Color
+  * If recalibrating Instance Manager gamestate, open the Instance Management panel and then click OnInsMan Color
+    * To open the Instance Management panel, Ctrl Click on a travel waypoint from the worldmap screen
 
-* Choose one of the three character types:
-   * Pure life based
-   * Hybrid life and Energy Shield
-   * Energy Shield only CI
+Inventory Calibration
+  * If recalibrating Empty Inventory Slot colors, Place all items in stash
+    * Once you have an empty inventory panel open, click Empty Color
+  * If recalibrating Mouseover Inventory Slot colors, Place every inventory slot with a 1 slot item
+    * This is easiest to do with 1x perandus coin stacks or currency stacks
+    * Once you have filled your inventory with 1 slot items, click Mouseover Color
+    * Items must not be unidentified
 
-Once you have selected your character type input the duration of your flasks. 
-  * If the duration is 4.8 seconds that translates to 4800 milliseconds
-  * Enter the duration of your flasks in the edit boxes.
+Detonate Mines Calibration
+  * If recalibrating Detonate Mine gamestate, Place a mine and then click Detonate Color
+    * If you are inside the Delve area you will need to use Detonate in Delve instead
+    * Only one is necessary, they both use the same color
 
-Now you select any special flasks. 
-  * Select mana or quicksilver for any relevant flasks, they do not rely on a health percent.
-  * There is no current config for mana flasks. They fire at one position only.
-
-* The radio buttons in each flask column are the triggered %Life/ES amounts.
-  * For any flask you wish to have activated on specific health amount, you will need to select either the ES trigger or the Life trigger in that flasks column. (20% to 90%)
-
-Below that there are checkboxes in the flask columns and two edit boxes on the leftmost side.
-* These are your primary attack key and secondary attack.
- * Check any of the boxes in each flask column to activate that flask when you are pressing the assigned key. 
-
-## Auto-Quit Options
-This section is rather simple, select the life percent and method of exit below that.
+## Additional Interface Options
+* Show GUI on Startup? ~~ Returns the script to its old function of popping up with the GUI when the script starts
+  * To quickly reload the script without needing to open the interface, press Alt+Escape and it will reload.
+* Are you using Steam ~~ Choose between steam client or Standalone launcher
+* Are you running 64 bit ~~ Choose between x86 or x64
+* Turn off Auto-Update ~~ Do not notify when a new version is released
+* Persistant Auto-Toggles ~~ Resume the state of Auto-Flask, Auto-Quit, or Auto-Quicksilver on Load
+* Aspect ratio ~~ lets you choose between Standard and UltraWide
+   * Standard is adjusted to 1920x1080 16:9
+   * UltraWide is adjusted to 3840x1080 32:9
+   * The script also attempts to adjust for height for standard 16:10 or UltraWide 16:5
+     * if you find that your resolution is not working, try using one of the above.
+* Adjust Latency ~~ This allows people with high latency to use the script. 
+  * 1 is default, 2 is 1/2 speed, 3 is 1/3 speed.
 
 ## QOL Settings
 This contains the location of your portal and wisdom scrolls. 
@@ -82,7 +99,10 @@ Other Settings:
   * Place the symbol in front of the hotkey **WITHOUT ANY SPACE**.
 
 ## Submit Settings
-* The save button is only enabled when the Path of Exile program has been detected as running.
-* The check button will appear when the program has been launched without PoE being open.
-  * Press the Check button to rescan for the PoE program and enable the save button.
+* The save button will save all settings to the INI file
+  * If you are in game, the save button will also resample the colors of Life, ES, and Mana
+    * It is important that you do not overwrite your color samples when you are not on character
+    * If you want to mess with settings while not on character, exit the game completely.
+      * Once you are in game, make sure to open GUI and press save if you need to resample.
+* The Load button will reload the saved settings
 * The wiki button links to this Wiki! 💃 
