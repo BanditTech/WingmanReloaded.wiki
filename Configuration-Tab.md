@@ -94,7 +94,7 @@ Other Settings:
 
 ### Hotkey Modifiers
 * this contains hints for setting up your hotkeys
-* If you need additional help, you can find the listing of all keys by pressing the ? button.
+* If you need additional help, you can find the [Autohotkey KeyList](https://www.autohotkey.com/docs/KeyList.htm) by pressing the ? button.
 * To apply a modifier to your hotkey, use the symbols on the left of your matching key in the hints.
   * Place the symbol in front of the hotkey **WITHOUT ANY SPACE**.
 
