@@ -14,7 +14,7 @@ The Reply Whisper section contains hotkeys that trigger ^{Enter}HotkeyString{Ent
 For each section there are Modifier, Keys and The String
   * In modifier, either put a blank box or the name of a key from [Autohotkey KeyList](https://www.autohotkey.com/docs/KeyList.htm)
     * These modifiers will activate the hotkeys for that tab, or if both are blank they will be always active in game.
-  * In Keys Assign the Hotkey for each specific String
+  * In Keys assign the Hotkey for each specific String
     * if not sure, then reference [Autohotkey KeyList](https://www.autohotkey.com/docs/KeyList.htm)
   * In Reply Whisper or Commands dropdown box you can write any string you want sent to chat
     * Use the dropdown list to choose from some default strings
