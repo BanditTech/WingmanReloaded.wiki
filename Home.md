@@ -7,9 +7,9 @@ For help with configuration:
 
 * [Flasks and Utility Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Flasks-and-Utility)
 * [Configuration Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Configuration-Tab)
-* [Profiles Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Profiles-Tab)
-* [Calibration Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Calibration-Tab)
 * [Inventory Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Inventory-Tab)
+* [Chat Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Chat-Tab)
+* [Controller Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Controller-Tab)
 
 For anyone running a Non-Supported Aspect Ratio:
 * [Aspect Ratio](https://github.com/BanditTech/WingmanReloaded/wiki/Aspect-Ratio)
