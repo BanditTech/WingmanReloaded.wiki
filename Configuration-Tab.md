@@ -1,3 +1,10 @@
+## Debug
+Enable the debug functions to perform functions with the Coord/Pixel tool
+  * When Debug is checked Coord/Pixel changes to Coord/Debug and is the "Debug tool"
+  * You will notice two new checkboxes
+    * Parse Item provides a series of messageboxes with information from the clipboard parser
+    * Pixel Grid provides a messagebox with information regarding the pixel grid locations and colors
+
 ## Calibration 
 The color of the game may be somewhat different for your computer. 
 Or maybe you have adjusted the resolution of the game.
