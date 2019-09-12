@@ -16,7 +16,7 @@ To access the loot filter, go to the Inventory Tab and click Custom Loot Filter
       * there are no confirmations to delete
 ## Example Filter Strings
 You can import any of these filter strings to test out how it works and get ideas on how to use it.
-  * Copy the string inside the box and then go to the Custom Loot Filter menu and hit import.
+  * Copy the string inside the box and then go to the Custom Loot Filter menu and hit Import Loot Filter.
 
 Here is an example of filtering for spellpower items:
 ```
