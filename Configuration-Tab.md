@@ -21,8 +21,6 @@ This section allows you to grab any individual pixel color for each game conditi
   * If recalibrating Stash gamestate, open Stash panel and then click OnStash Color
   * If recalibrating Vendor gamestate, open the Vendor sell panel and then click OnVendor Color
   * If recalibrating Divination gamestate, open the Divination Trade panel and then click OnDiv Color
-  * If recalibrating Instance Manager gamestate, open the Instance Management panel and then click OnInsMan Color
-    * To open the Instance Management panel, Ctrl Click on a travel waypoint from the worldmap screen
 
 Inventory Calibration
   * If recalibrating Empty Inventory Slot colors, Place all items in stash
