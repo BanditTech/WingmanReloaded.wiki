@@ -4,6 +4,8 @@ We all have problems getting things to work sometimes, and this script can be no
 ## First Step of Every Fresh Install
 Calibration is the most important single thing you can do when first configuring the script. The [Calibration](https://github.com/BanditTech/WingmanReloaded/wiki/Configuration-Tab#calibration) section of the Configuration tab is where you can capture all the colors the script uses to compare from. This is by far the most common issue reported, and it is the easiest to solve.
 
+Once you have done your calibration, I would suggest going through the settings in [Flasks and Utility](https://github.com/BanditTech/WingmanReloaded/wiki/Flasks-and-Utility) to configure how it will use your flasks. Next you should [Assign stash tabs to loot type](https://github.com/BanditTech/WingmanReloaded/wiki/Inventory-Tab) so it will sort out your inventory at the stash. Optional functions to configure are: [Chat Hotkeys](https://github.com/BanditTech/WingmanReloaded/wiki/Chat-Tab), [Set up Loot Vacuum](https://github.com/BanditTech/WingmanReloaded/wiki/Loot-Vacuum), [Add Custom Loot Filters](https://github.com/BanditTech/WingmanReloaded/wiki/Custom-Loot-Filter), [Configure Controller Support](https://github.com/BanditTech/WingmanReloaded/wiki/Controller-Tab)
+
 ## Nothing seems to work even after calibration
 This is likely being caused by an old installation of AutoHotkey, go ahead and update to the newest version to resolve these type of issue. You can find the version of autohotkey by pressing the Windows button, type "Autohotkey" then press enter. When the help page opens, go to Quick Reference on the top left and it will display the version number you have installed. As of writing this, the current AHK version is 1.1.30.03
 
