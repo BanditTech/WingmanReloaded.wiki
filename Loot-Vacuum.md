@@ -1,4 +1,3 @@
-# Loot Vacuum
 In order to utilize the Loot Vacuum you need to use special loot filters in game which remove all the variation from the background colors so they can be either Black or White. Luckily the font color and the Border color can be anything, and FilterBlade makes it easy to change all the backgrounds, texts and borders at once.
 
 ## Setup
