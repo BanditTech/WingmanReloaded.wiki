@@ -11,6 +11,7 @@ For help with configuration:
 * [Chat Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Chat-Tab)
 * [Controller Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Controller-Tab)
 * [Custom Loot Filter](https://github.com/BanditTech/WingmanReloaded/wiki/Custom-Loot-Filter)
+* [Loot Vacuum](https://github.com/BanditTech/WingmanReloaded/wiki/Loot-Vacuum)
 
 For anyone running a Non-Supported Aspect Ratio:
 * [Aspect Ratio](https://github.com/BanditTech/WingmanReloaded/wiki/Aspect-Ratio)
