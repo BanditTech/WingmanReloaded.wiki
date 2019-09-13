@@ -14,3 +14,4 @@ This section allows you to choose where the items are sent to in your stash tabs
   * Any currency or item that is marked with a SpecialType will not be vendored
   * Same applies to Custom Loot Filter items
 * Trade Divination? ~~ When enabled the script will trade full divination stacks it finds in the inventory.
+* Leave Map Un-Id? ~~ When enabled maps will remain Un-ID for extra bonus on map device.
