@@ -9,7 +9,7 @@ This will help you get the files placed in the proper place and loaded in game.
   * There should now be 7 filterblade files in the directory with different strictness levels
   * Load into the game, and go into the options.
     * At the bottom of UI find List of Item Filters 
-    * load the filter strictness you want to use from the dropdownlist
+    * load the chosen filter from the dropdownlist and save
   * Now open Wingman GUI and go to Configuration
     * Check the box Loot Vacuum 
     * Make sure that Item Pickup is bound to the ingame key
