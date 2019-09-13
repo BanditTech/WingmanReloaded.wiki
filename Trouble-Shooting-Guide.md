@@ -5,7 +5,7 @@ We all have problems getting things to work sometimes, and this script can be no
 Calibration is the most important single thing you can do when first configuring the script. The [Calibration](https://github.com/BanditTech/WingmanReloaded/wiki/Configuration-Tab#calibration) section of the Configuration tab is where you can capture all the colors the script uses to compare from. This is by far the most common issue reported, and it is the easiest to solve.
 
 ## Nothing seems to work even after calibration
-This is likely being caused by an old installation of AutoHotkey, go ahead and update to the newest version to resolve these type of issue. You can find the version of autohotkey by pressing the window button, type "Autohotkey" and when the help page opens, go to Quick Reference on the top left and it will display the version number you have installed. As of writing this, the current AHK version is 1.1.30.03
+This is likely being caused by an old installation of AutoHotkey, go ahead and update to the newest version to resolve these type of issue. You can find the version of autohotkey by pressing the Windows button, type "Autohotkey" and when the help page opens, go to Quick Reference on the top left and it will display the version number you have installed. As of writing this, the current AHK version is 1.1.30.03
 
 ## Mana seems to not fire
 The way the script is designed, there is only [one mana location](https://github.com/BanditTech/WingmanReloaded/wiki/Flasks-and-Utility#flask-settings) being checked for. You can see an image illustrating this point on the Flasks and Utility wiki page. Mana only fires once it reaches that point.
