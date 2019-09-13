@@ -14,6 +14,8 @@ To access the loot filter, go to the Inventory Tab and click Custom Loot Filter
     * Export button to make a copy or share the JSON string
     * Rem: button is to remove that group from the filter
       * there are no confirmations to delete
+  * To have the script reload the changes just exit the Custom Loot Filter window
+
 ## Example Filter Strings
 You can import any of these filter strings to test out how it works and get ideas on how to use it.
   * Copy the string inside the box and then go to the Custom Loot Filter menu and hit Import Loot Filter.
