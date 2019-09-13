@@ -3,6 +3,8 @@
 
 Here are some links for the [Project Page](https://github.com/BanditTech/WingmanReloaded) and the [Latest Release](https://github.com/BanditTech/WingmanReloaded/releases/latest)
 
+[Trouble Shooting Guide](https://github.com/BanditTech/WingmanReloaded/wiki/Trouble-Shooting-Guide)
+
 For help with configuration:
 
 * [Flasks and Utility Tab](https://github.com/BanditTech/WingmanReloaded/wiki/Flasks-and-Utility)
