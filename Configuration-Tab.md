@@ -22,15 +22,20 @@ This section allows you to grab any individual pixel color for each game conditi
   * If recalibrating Vendor gamestate, open the Vendor sell panel and then click OnVendor Color
   * If recalibrating Divination gamestate, open the Divination Trade panel and then click OnDiv Color
 
-Inventory Calibration
-  * If recalibrating Empty Inventory Slot colors, Place all items in stash
-    * Once you have an empty inventory panel open, click Empty Color
-  * If recalibrating Mouseover Inventory Slot colors, Place every inventory slot with a 1 slot item
-    * This is easiest to do with 1x perandus coin stacks or currency stacks
-    * Once you have filled your inventory with 1 slot items, click Mouseover Color
-    * Items must not be unidentified
+### Inventory Calibration
+These calibrations require a single item to perform. When calibrating Identified or Empty colors you need a single slot (1x1) item which has a blue background. Items that work well for this are currency items since you can gain them as soon as reaching town. When calibrating Unidentified or Mouseover colors you need a single slot item which has a red background such as un-usable gems or unidentified rings or amulets. These can be attained fairly quickly, but may require you to go into standard for calibration if you cannot wait.
 
-Detonate Mines Calibration
+  * If recalibrating Identified / Empty Inventory Slot colors
+    * Place all items in stash, then put one currency or 1x1 identified item in the top left corner
+    * Once you have the inventory panel open with a single identified item in top left, click Id / Empty
+  * If recalibrating UnId / Mouseover Inventory Slot colors
+    * Place all items in stash, then place a single red background 1x1 item in top left 
+    * Any Unidentified or Unusable item will have a red background
+    * Once you have a single Red Background item in the top left, click Mouseover Color
+
+These calibrations move the item from slot 1 to 60. Input is blocked to prevent closing panels or moving the mouse.
+
+### Detonate Mines Calibration
   * If recalibrating Detonate Mine gamestate, Place a mine and then click Detonate Color
     * If you are inside the Delve area you will need to use Detonate in Delve instead
     * Only one is necessary, they both use the same color
