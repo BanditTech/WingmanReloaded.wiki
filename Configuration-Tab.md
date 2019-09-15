@@ -31,7 +31,7 @@ These calibrations require a single item to perform. When calibrating Identified
   * If recalibrating UnId / Mouseover Inventory Slot colors
     * Place all items in stash, then place a single red background 1x1 item in top left 
     * Any Unidentified or Unusable item will have a red background
-    * Once the inventory panel is open with a single Red Background item in the top left, click Mouseover Color
+    * Once the inventory panel is open with a single Red Background item in the top left, click UnId / Mouseover
 
 These calibrations move the item from slot 1 to 60. Input is blocked to prevent closing panels or moving the mouse.
 
