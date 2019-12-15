@@ -13,8 +13,10 @@ This will help you get the files placed in the proper place and loaded in game.
   * Now open Wingman GUI and go to Configuration
     * Check the box Loot Vacuum 
     * Make sure that Item Pickup is bound to the ingame key
+    * Open the menu by clicking on the button
+    * Resample whatever colors you want, or add/remove color sets
 
 ## Using it!
 While in game mouse over an item and hold the Item Pickup hotkey
-  * Any item under the mouse will be picked up
-  * The item backgrounds must be exactly black or white.
+  * Any item within set area of the mouse will be picked up
+  * The item backgrounds must be non transparent.
