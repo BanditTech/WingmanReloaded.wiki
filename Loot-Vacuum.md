@@ -2,8 +2,8 @@ In order to utilize the Loot Vacuum you need to use special loot filters in game
 
 ## Setup
 This will help you get the files placed in the proper place and loaded in game.
-  * Grab the latest version of [FilterBlade.zip](https://github.com/BanditTech/WingmanReloaded/blob/master/FilterBlade.zip?raw=true)
-  * Or download adjust the filter to you liking on [FilterBlade](https://www.filterblade.xyz/?profile=throwawaysfortheplebs&saveState=Wingman&platform=pc)
+  * Grab the latest version of [FilterBlade.zip](https://github.com/BanditTech/WingmanReloaded/blob/master/FilterBlade.zip?raw=true) from the project github
+  * Or adjust the filter to you liking on [FilterBlade](https://www.filterblade.xyz/?profile=throwawaysfortheplebs&saveState=Wingman&platform=pc) and then download that
   * Extract the contents into folder:
     * C:\Users\ **UserName** \Documents\My games\Path of Exile
   * There should now be 7 filterblade files in the directory with different strictness levels
