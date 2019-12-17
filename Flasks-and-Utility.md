@@ -12,8 +12,8 @@ Once you have selected your character type input the duration of your flasks.
 
 Now you select any special flasks, they are labeled on the left Quicks. and Mana. 
   * Select mana or quicksilver for any relevant flasks, they do not rely on a health percent.
-  * There is no current % selection for mana flasks. 
-    * They fire at one position only, just above the very bottom right.
+  * You can adjust the sample location for all mana flask on the right side of the row. 
+    * 0 is the location shown in the image, 100 is near the top edge of the globe.
       * ![Mana Location](https://i.imgur.com/mycghe3.png)
 
 * The radio buttons in each flask column are the triggered %Life/ES amounts.
