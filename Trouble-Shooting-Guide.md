@@ -17,6 +17,7 @@ Click the up or down arrows adjust the triggered amount. 0 is around 15% mana an
 This can be caused by incorrect calibration, or you have turned off stash tabs somehow.
   * [Calibration](https://github.com/BanditTech/WingmanReloaded/wiki/Configuration-Tab#calibration)
   * [ID/Vend/Stash Options](https://github.com/BanditTech/WingmanReloaded/wiki/Inventory-Tab#idvendstash-options)
+
 Make sure you have also enabled the category for the Type of item you want to stash, and assign a tab
 
 ## Auto-quit kicks me out of game when I go into darkness while delving
