@@ -29,6 +29,8 @@ Select the life percent and method of exit below that.
   * Go to Configuration tab and select either Steam client and/or 64 Bit
     * steam x64 is default
   * Normal /exit simply types in /exit to chat
+  * Portal uses a portal then clicks on it
+  * DC causes your TCP connection to terminate momentarily
 
 ## Flask Profile Management
 This section contains all the Flask Profiles and their assigned names.
