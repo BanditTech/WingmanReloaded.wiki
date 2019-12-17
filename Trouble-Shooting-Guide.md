@@ -10,15 +10,24 @@ Once you have done your calibration, you will also want to make sure you Client.
 This is likely being caused by an old installation of AutoHotkey, go ahead and update to the newest version to resolve these type of issue. You can find the version of autohotkey by pressing the Windows button, type "Autohotkey" then press enter. When the help page opens, go to Quick Reference on the top left and it will display the version number you have installed. As of writing this, the current AHK version is 1.1.30.03
 
 ## Mana seems to not fire
-The way the script is designed, there is only [one mana location](https://github.com/BanditTech/WingmanReloaded/wiki/Flasks-and-Utility#flask-settings) being checked for. You can see an image illustrating this point on the Flasks and Utility wiki page. Mana only fires once it reaches that point.
+Mana is sampled very near to being empty, you can adjust this sampled position in the Mana row of the flask setup.
+Click the up or down arrows adjust the triggered amount. 0 is around 15% mana and 100 is around 90% mana.
 
 ## Loot does not transfer into stash
-This is cause by incorrect calibration, or you have turned off stash tabs somehow.
+This can be caused by incorrect calibration, or you have turned off stash tabs somehow.
   * [Calibration](https://github.com/BanditTech/WingmanReloaded/wiki/Configuration-Tab#calibration)
   * [ID/Vend/Stash Options](https://github.com/BanditTech/WingmanReloaded/wiki/Inventory-Tab#idvendstash-options)
+Make sure you have also enabled the category for the Type of item you want to stash, and assign a tab
 
 ## Auto-quit kicks me out of game when I go into darkness while delving
-This is a limitation in how the script samples the health globe. Unfortunately, there is no way to get around this limitation and all Life or Hybrid characters are advised to turn off Auto-Quit when delving the mines.
+Make sure you have OHB for delve turned on, if you do not, darkness will cause you to register as 0% health.
+OHB for delve has only been tested and working for resolutions with 1080 height.
+I will try making a guide on how to sample that soon.
 
-
+## The script doesn't register me being in the zone when it loads.
+Your Client.txt file is probably too large, or not encoded properly for foreign languages.
+If you check Debug messages and C log and see that your current location on loading is "Log too large"
+  This means you need to clear the file to fix it, it cannot be over 128mb
+If the location says "1k Line Break" you may need to encode your Client.txt file with UTF-8-BOM
+  Open the file with notepad, then save as, then select encoding and choose UTF-8 with BOM, save the file and overwrite
 
