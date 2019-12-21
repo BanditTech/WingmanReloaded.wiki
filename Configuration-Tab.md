@@ -29,6 +29,8 @@ Check if everything is working by checking your gamestates. This will confirm wh
     * If you are inside the Delve area you will need to use Detonate in Delve instead
     * Only one is necessary, they both use the same color
 
+### Sample OHB
+This will let you confirm if the script is able to detect the OHB. If you are not using a resolution with 1080 height then it will likely not work. If it detects your OHB it will resample the health color for use in the Azurite Mines.
 
 ## Additional Interface Options
 * Show GUI on Startup? ~~ Returns the script to its old function of popping up with the GUI when the script starts
