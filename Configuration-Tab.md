@@ -5,7 +5,7 @@ Enable the debug messages to have tooltips for specific components of the script
 
 ## Gamestate Calibration 
 The color of the game may be somewhat different for your computer. 
-Or maybe you have adjusted the resolution of the game.
+Or maybe you have adjusted the resolution of the game, or sometimes the pixels change colors after a patch.
 In these situations we would need to have some way to recalibrate those colors.
 
 ### Run the wizard
