@@ -1,19 +1,20 @@
 ## Debug
-Enable the debug functions to perform functions with the Coord/Pixel tool
-  * When Debug is checked Coord/Pixel changes to Coord/Debug and is the "Debug tool"
-  * You will notice two new checkboxes
-    * Parse Item provides a series of messageboxes with information from the clipboard parser
-    * Pixel Grid provides a messagebox with information regarding the pixel grid locations and colors
+Enable the debug messages to have tooltips for specific components of the script
+  * C log allows for information related to the client.txt parser
+  * Flask MS lets you see information about the Flasks timer
 
-## Calibration 
+## Gamestate Calibration 
 The color of the game may be somewhat different for your computer. 
 Or maybe you have adjusted the resolution of the game.
 In these situations we would need to have some way to recalibrate those colors.
 
-This section allows you to grab any individual pixel color for each game condition. 
-  * If recalibrating Hideout gamestate, enter your hideout and then 
-    * Make sure your Hideout menu is displayed then click OnHideout Color
-    * Make sure your Hideout menu is Minimized then click OnHideoutMin Color
+### Run the wizard
+This will let you sample all of the calibrations quickly in sequence, just check the samples you want to adjust and then start. Follow the instructions from each tooltip.
+
+### Show Gamestates
+Check if everything is working by checking your gamestates. This will confirm what the script is able to detect. This also allows you to confirm if the inventory grid is working properly as well.
+
+### Individual Samples section allows you to grab any individual pixel color for each game condition. 
   * If recalibrating on character gamestate, simply be on a character and then click OnChar Color
   * If recalibrating Chat gamestate, open Chat panel and then click OnChat Color
     * Make sure no other panels are open moving the chat.
@@ -21,24 +22,13 @@ This section allows you to grab any individual pixel color for each game conditi
   * If recalibrating Stash gamestate, open Stash panel and then click OnStash Color
   * If recalibrating Vendor gamestate, open the Vendor sell panel and then click OnVendor Color
   * If recalibrating Divination gamestate, open the Divination Trade panel and then click OnDiv Color
-
-### Inventory Calibration
-These calibrations require a single item to perform. When calibrating Identified or Empty colors you need a single slot (1x1) item which has a blue background. Items that work well for this are currency items since you can gain them as soon as reaching town. When calibrating Unidentified or Mouseover colors you need a single slot item which has a red background such as un-usable gems or unidentified rings or amulets. These can be attained fairly quickly, but may require you to go into standard for calibration if you cannot wait.
-
-  * If recalibrating Identified / Empty Inventory Slot colors
-    * Place all items in stash, then put one currency or 1x1 identified item in the top left corner
-    * Once the inventory panel is open with a single identified item in the top left, click Id / Empty
-  * If recalibrating UnId / Mouseover Inventory Slot colors
-    * Place all items in stash, then place a single red background 1x1 item in top left 
-    * Any Unidentified or Unusable item will have a red background
-    * Once the inventory panel is open with a single Red Background item in the top left, click UnId / Mouseover
-
-These calibrations move the item from slot 1 to 60. Input is blocked to prevent closing panels or moving the mouse.
-
-### Detonate Mines Calibration
-  * If recalibrating Detonate Mine gamestate, Place a mine and then click Detonate Color
+  * If recalibrating Menu gamestate, open the Passives Tree or Atlas menu
+  * Empty Inventory Calibration
+    * This calibration requires an empty inventory to perform, make sure all slots are empty 
+  * Detonate Mines Calibration - Place a mine and then click Detonate Color
     * If you are inside the Delve area you will need to use Detonate in Delve instead
     * Only one is necessary, they both use the same color
+
 
 ## Additional Interface Options
 * Show GUI on Startup? ~~ Returns the script to its old function of popping up with the GUI when the script starts
