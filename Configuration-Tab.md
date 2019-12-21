@@ -40,7 +40,9 @@ This will let you confirm if the script is able to detect the OHB. If you are no
 * Turn off Auto-Update ~~ Do not notify when a new version is released
 * Persistant Auto-Toggles ~~ Resume the state of Auto-Flask, Auto-Quit, or Auto-Quicksilver on Load
 * Aspect ratio ~~ lets you choose between Standard and UltraWide
+   * Classic is adjusted to 1440x1080 12:9 aka 4:3
    * Standard is adjusted to 1920x1080 16:9
+   * Cinematic is adjusted to 2560x1080 21:9
    * UltraWide is adjusted to 3840x1080 32:9
    * The script also attempts to adjust for height for standard 16:10 or UltraWide 16:5
      * if you find that your resolution is not working, try using one of the above.
